@@ -1,0 +1,13 @@
+{
+  "name": "image-bg-remover",
+  "version": "1.0.0",
+  "description": "Image Background Remover using Cloudflare Workers and remove.bg API",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^3.24.0"
+  }
+}
